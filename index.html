@@ -1,12 +1,132 @@
-<!DOCTYPE html>
-<html lang="en">
+!<!DOCTYPE html>
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Animation</title>
+    <title>Nathalie Chamard Opticiens - Votre Opticien de Confiance</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <div class="carre"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>Nathalie Chamard</h1>
+                    <p class="tagline">Opticiens</p>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#produits">Produits</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="menu-toggle">☰</button>
+            </div>
+        </nav>
+    </header>
+
+
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <h2>Bienvenue chez Nathalie Chamard Opticiens</h2>
+            <p>Découvrez notre collection exclusive de lunettes et verres</p>
+            <button class="cta-btn">Prendre Rendez-vous</button>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Nos Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">👓</div>
+                    <h3>Verres Correcteurs</h3>
+                    <p>Large gamme de verres pour corriger votre vision avec style et confort.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🕶️</div>
+                    <h3>Lunettes de Soleil</h3>
+                    <p>Protégez vos yeux avec nos lunettes de soleil tendance et protectrices.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3>Test Visuel</h3>
+                    <p>Examen complet de votre vision par nos opticiens qualifiés.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💎</div>
+                    <h3>Marques Prestigieuses</h3>
+                    <p>Sélection des meilleures marques internationales de haute qualité.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="produits" id="produits">
+        <div class="container">
+            <h2>Nos Collections</h2>
+            <div class="produits-grid">
+                <div class="produit-card">
+                    <div class="produit-image">👓</div>
+                    <h3>Collection Classique</h3>
+                    <p>Des montures intemporelles pour tous les styles</p>
+                    <button class="btn-secondary">Découvrir</button>
+                </div>
+                <div class="produit-card">
+                    <div class="produit-image">🎨</div>
+                    <h3>Collection Moderne</h3>
+                    <p>Designs contemporains et tendances</p>
+                    <button class="btn-secondary">Découvrir</button>
+                </div>
+                <div class="produit-card">
+                    <div class="produit-image">✨</div>
+                    <h3>Collection Premium</h3>
+                    <p>Luxe et élégance pour les connaisseurs</p>
+                    <button class="btn-secondary">Découvrir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Nous Contacter</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>📍 Adresse</h3>
+                        <p>123 Rue de l'Optique<br>75000 Paris, France</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📞 Téléphone</h3>
+                        <p>+33 (0) 1 23 45 67 89</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>📧 Email</h3>
+                        <p>contact@nacharmard-opticiens.fr</p>
+                    </div>
+                    <div class="info-item">
+                        <h3>🕐 Horaires</h3>
+                        <p>Lun-Ven: 9h-19h<br>Sam: 9h-18h<br>Dim: Fermé</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Votre Nom" required>
+                    <input type="email" placeholder="Votre Email" required>
+                    <textarea placeholder="Votre Message" rows="5" required></textarea>
+                    <button type="submit" class="cta-btn">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Nathalie Chamard Opticiens. Tous droits réservés.</p>
+            <p>Votre vision, notre passion</p>
+        </div>
+    </footer>
 </body>
 </html>
